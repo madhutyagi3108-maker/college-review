@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Details - CollegeJaano</title>
+    <meta name="description" content="View detailed college information, ratings, reviews, and placement data.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+
+<body data-page="detail">
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">College<span>Jaano</span></div>
+            <div class="preloader-bar">
+                <div class="preloader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo"><i class="fas fa-graduation-cap"></i>College<span>Jaano</span></a>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a>
+                <a href="colleges.html" class="nav-link active"><i class="fas fa-university"></i> Colleges</a>
+                <a href="reviews.html" class="nav-link"><i class="fas fa-star"></i> Reviews</a>
+                <a href="compare.html" class="nav-link"><i class="fas fa-balance-scale"></i> Compare</a>
+                <a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a>
+            </div>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-ghost"><i class="fas fa-sign-in-alt"></i> Login</a>
+                <a href="signup.html" class="btn btn-primary">Get Started</a>
+                <button class="nav-toggle" id="navToggle"
+                    aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="detail-hero">
+        <div class="container">
+            <div class="breadcrumb" style="justify-content:flex-start;margin-bottom:1.5rem;">
+                <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i>
+                <a href="colleges.html">Colleges</a> <i class="fas fa-chevron-right"></i>
+                <span id="detailBreadcrumb">College</span>
+            </div>
+            <div class="detail-hero-content">
+                <div class="detail-logo"><i class="fas fa-university"></i></div>
+                <div class="detail-info">
+                    <h1 id="detailName">College Name</h1>
+                    <div class="detail-meta">
+                        <span class="detail-meta-item" id="detailLocation"></span>
+                        <span class="detail-meta-item" id="detailType"></span>
+                        <span class="detail-meta-item" id="detailEstablished"></span>
+                        <span class="detail-meta-item" id="detailRating"></span>
+                    </div>
+                    <div class="detail-actions">
+                        <a href="reviews.html" class="btn btn-primary"><i class="fas fa-pen"></i> Write Review</a>
+                        <a href="compare.html" class="btn btn-outline"><i class="fas fa-balance-scale"></i> Compare</a>
+                        <button class="btn btn-ghost" onclick="showToast('College saved to your list!','success')"><i
+                                class="fas fa-bookmark"></i> Save</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="detail-content">
+        <div class="container">
+            <div class="detail-layout">
+                <div class="detail-main">
+                    <div class="detail-card">
+                        <h2><i class="fas fa-info-circle"></i> College Overview</h2>
+                        <div class="info-grid" id="detailInfoGrid"></div>
+                    </div>
+                    <div class="detail-card">
+                        <h2><i class="fas fa-star"></i> Ratings Breakdown</h2>
+                        <div class="rating-bars" id="detailRatings"></div>
+                    </div>
+                    <div class="detail-card">
+                        <h2><i class="fas fa-book"></i> Courses Offered</h2>
+                        <div class="college-card-tags" id="detailCourses" style="gap:0.6rem;"></div>
+                    </div>
+                    <div class="detail-card">
+                        <h2><i class="fas fa-comments"></i> Student Reviews</h2>
+                        <div id="detailReviews"></div>
+                    </div>
+                </div>
+                <div class="detail-sidebar">
+                    <div class="sidebar-card">
+                        <h3>Quick Stats</h3>
+                        <div class="quick-stats" id="quickStats"></div>
+                    </div>
+                    <div class="sidebar-card">
+                        <h3>Similar Colleges</h3>
+                        <div style="display:flex;flex-direction:column;gap:0.75rem;margin-top:0.5rem;"
+                            id="similarColleges">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="footer">
+        <div class="footer-wave"><svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,60 C360,120 720,0 1080,60 C1260,90 1380,70 1440,60 L1440,120 L0,120 Z"
+                    fill="currentColor" />
+            </svg></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand"><a href="index.html" class="footer-logo"><i
+                            class="fas fa-graduation-cap"></i>College<span>Jaano</span></a>
+                    <p>India's most trusted college review platform.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="colleges.html">Colleges</a></li>
+                        <li><a href="reviews.html">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Streams</h4>
+                    <ul>
+                        <li><a href="colleges.html">Engineering</a></li>
+                        <li><a href="colleges.html">Medical</a></li>
+                        <li><a href="colleges.html">Management</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe for updates.</p>
+                    <form class="newsletter-form" id="newsletterForm"><input type="email" placeholder="Your email"
+                            required><button type="submit"><i class="fas fa-paper-plane"></i></button></form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CollegeJaano. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+    <script src="js/data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/pages.js"></script>
+</body>
+
+</html>

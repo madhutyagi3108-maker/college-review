@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Reviews - CollegeJaano | Honest College Reviews</title>
+    <meta name="description" content="Read and write honest college reviews. Help students make better decisions.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+
+<body data-page="reviews">
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">College<span>Jaano</span></div>
+            <div class="preloader-bar">
+                <div class="preloader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo"><i class="fas fa-graduation-cap"></i>College<span>Jaano</span></a>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a>
+                <a href="colleges.html" class="nav-link"><i class="fas fa-university"></i> Colleges</a>
+                <a href="reviews.html" class="nav-link active"><i class="fas fa-star"></i> Reviews</a>
+                <a href="compare.html" class="nav-link"><i class="fas fa-balance-scale"></i> Compare</a>
+                <a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a>
+            </div>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-ghost"><i class="fas fa-sign-in-alt"></i> Login</a>
+                <a href="signup.html" class="btn btn-primary">Get Started</a>
+                <button class="nav-toggle" id="navToggle"
+                    aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumb"><a href="index.html">Home</a> <i class="fas fa-chevron-right"></i>
+                <span>Reviews</span></div>
+            <h1>Student <span class="gradient-text">Reviews</span></h1>
+            <p>Honest reviews from real students to help you make the right choice</p>
+        </div>
+    </section>
+
+    <section class="reviews-page">
+        <div class="container">
+            <div class="reviews-layout">
+                <div class="reviews-list" id="reviewsList"></div>
+                <div class="detail-sidebar">
+                    <div class="write-review-card">
+                        <h3><i class="fas fa-pen" style="color:var(--primary-400);margin-right:0.5rem;"></i>Write a
+                            Review</h3>
+                        <form id="writeReviewForm">
+                            <div class="form-group">
+                                <label>Select College</label>
+                                <select class="form-select" required>
+                                    <option value="">Choose college...</option>
+                                    <option>IIT Delhi</option>
+                                    <option>IIT Bombay</option>
+                                    <option>BITS Pilani</option>
+                                    <option>AIIMS Delhi</option>
+                                    <option>IIM Ahmedabad</option>
+                                    <option>NLSIU Bangalore</option>
+                                    <option>NIT Trichy</option>
+                                    <option>VIT Vellore</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Your Rating</label>
+                                <div class="star-rating-input">
+                                    <i class="far fa-star" data-rating="1"></i>
+                                    <i class="far fa-star" data-rating="2"></i>
+                                    <i class="far fa-star" data-rating="3"></i>
+                                    <i class="far fa-star" data-rating="4"></i>
+                                    <i class="far fa-star" data-rating="5"></i>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Review Title</label>
+                                <input type="text" class="form-input" placeholder="Summarize your experience" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Your Review</label>
+                                <textarea class="form-textarea" placeholder="Share your detailed experience..."
+                                    required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i> Submit Review
+                            </button>
+                        </form>
+                    </div>
+                    <div class="sidebar-card">
+                        <h3>Review Guidelines</h3>
+                        <div style="display:flex;flex-direction:column;gap:0.75rem;margin-top:0.5rem;">
+                            <div style="display:flex;gap:0.5rem;font-size:0.85rem;color:var(--text-secondary);"><i
+                                    class="fas fa-check-circle"
+                                    style="color:var(--success-400);margin-top:2px;"></i><span>Be honest and
+                                    genuine</span></div>
+                            <div style="display:flex;gap:0.5rem;font-size:0.85rem;color:var(--text-secondary);"><i
+                                    class="fas fa-check-circle"
+                                    style="color:var(--success-400);margin-top:2px;"></i><span>Include specific
+                                    details</span></div>
+                            <div style="display:flex;gap:0.5rem;font-size:0.85rem;color:var(--text-secondary);"><i
+                                    class="fas fa-check-circle"
+                                    style="color:var(--success-400);margin-top:2px;"></i><span>Cover academics &
+                                    placements</span></div>
+                            <div style="display:flex;gap:0.5rem;font-size:0.85rem;color:var(--text-secondary);"><i
+                                    class="fas fa-check-circle"
+                                    style="color:var(--success-400);margin-top:2px;"></i><span>Be respectful and
+                                    constructive</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="footer">
+        <div class="footer-wave"><svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,60 C360,120 720,0 1080,60 C1260,90 1380,70 1440,60 L1440,120 L0,120 Z"
+                    fill="currentColor" />
+            </svg></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand"><a href="index.html" class="footer-logo"><i
+                            class="fas fa-graduation-cap"></i>College<span>Jaano</span></a>
+                    <p>India's most trusted college review platform.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="colleges.html">Colleges</a></li>
+                        <li><a href="reviews.html">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Streams</h4>
+                    <ul>
+                        <li><a href="colleges.html">Engineering</a></li>
+                        <li><a href="colleges.html">Medical</a></li>
+                        <li><a href="colleges.html">Management</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe for updates.</p>
+                    <form class="newsletter-form" id="newsletterForm"><input type="email" placeholder="Your email"
+                            required><button type="submit"><i class="fas fa-paper-plane"></i></button></form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CollegeJaano. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+    <script src="js/data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/pages.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compare Colleges - CollegeJaano | Side by Side Comparison</title>
+    <meta name="description" content="Compare colleges side by side. Analyze fees, placements, ratings, and more.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+
+<body data-page="compare">
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">College<span>Jaano</span></div>
+            <div class="preloader-bar">
+                <div class="preloader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo"><i class="fas fa-graduation-cap"></i>College<span>Jaano</span></a>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a>
+                <a href="colleges.html" class="nav-link"><i class="fas fa-university"></i> Colleges</a>
+                <a href="reviews.html" class="nav-link"><i class="fas fa-star"></i> Reviews</a>
+                <a href="compare.html" class="nav-link active"><i class="fas fa-balance-scale"></i> Compare</a>
+                <a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a>
+            </div>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-ghost"><i class="fas fa-sign-in-alt"></i> Login</a>
+                <a href="signup.html" class="btn btn-primary">Get Started</a>
+                <button class="nav-toggle" id="navToggle"
+                    aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumb"><a href="index.html">Home</a> <i class="fas fa-chevron-right"></i>
+                <span>Compare</span></div>
+            <h1>Compare <span class="gradient-text">Colleges</span></h1>
+            <p>Compare colleges side by side to make informed decisions</p>
+        </div>
+    </section>
+
+    <section class="compare-page">
+        <div class="container">
+            <div class="compare-selector">
+                <div class="compare-select-card" id="compareSelect1"></div>
+                <div class="compare-vs">VS</div>
+                <div class="compare-select-card" id="compareSelect2"></div>
+            </div>
+            <div style="text-align:center;margin-bottom:2rem;">
+                <button class="btn btn-primary btn-lg" id="compareBtn">
+                    <i class="fas fa-balance-scale"></i> Compare Now
+                </button>
+            </div>
+            <div class="compare-table" id="compareTable" style="display:none;">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>College 1</th>
+                            <th>College 2</th>
+                        </tr>
+                    </thead>
+                    <tbody id="compareTableBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="footer">
+        <div class="footer-wave"><svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,60 C360,120 720,0 1080,60 C1260,90 1380,70 1440,60 L1440,120 L0,120 Z"
+                    fill="currentColor" />
+            </svg></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand"><a href="index.html" class="footer-logo"><i
+                            class="fas fa-graduation-cap"></i>College<span>Jaano</span></a>
+                    <p>India's most trusted college review platform.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="colleges.html">Colleges</a></li>
+                        <li><a href="reviews.html">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Streams</h4>
+                    <ul>
+                        <li><a href="colleges.html">Engineering</a></li>
+                        <li><a href="colleges.html">Medical</a></li>
+                        <li><a href="colleges.html">Management</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe for updates.</p>
+                    <form class="newsletter-form" id="newsletterForm"><input type="email" placeholder="Your email"
+                            required><button type="submit"><i class="fas fa-paper-plane"></i></button></form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CollegeJaano. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+    <script src="js/data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/pages.js"></script>
+</body>
+
+</html>
